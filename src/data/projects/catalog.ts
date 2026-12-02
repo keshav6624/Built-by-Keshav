@@ -110,4 +110,22 @@ export const projectCatalog = [
     description: 'A React, Node.js, Express, and PostgreSQL examination system with JWT authentication, role-based access, course and question management, exam attempts, grading, performance analytics, and deployed frontend support.',
     stack: ['React', 'Vite', 'Node.js', 'Express', 'PostgreSQL', 'JWT', 'Tailwind CSS'], metric: 'Exam workflow reliability', businessImpact: 'Keeps course setup, exams, grading, and results in one role-based flow.', showItems: ['Role-based access', 'Course management', 'Exam creation', 'Grading', 'Analytics', 'Results portal'], tags: ['JavaScript', 'Education', 'Full-Stack'], featured: false, date: 'May 2025', category: 'build', github: 'https://github.com/keshav6624/University_Exam_System', content: `Overview\nUniversity Examination Management System is a role-based platform for administering university courses, exams, submissions, grading, and results.\n\nRoles and workflows\n• Admins manage departments, teachers, students, courses, uploads, logs, and analytics.\n• Teachers create courses and exams, manage questions, grade submissions, and publish results.\n• Students view enrolled courses, attempt exams, submit answers, and review performance.\n\nTechnical foundation\nThe frontend uses React, Vite, React Router, Axios, Tailwind CSS, Recharts, and Framer Motion. The backend uses Node.js, Express, PostgreSQL, JWT authentication, validation, and role-based middleware.\n\nDeployment\nThe project includes a live frontend deployment and a separate backend deployment workflow.`
   },
+  {
+    id: 'memory-mesh',
+    title: 'MemoryMesh',
+    image: projectImages.memoryMesh,
+    shortDescription: 'Conflict-aware AI memory infrastructure with evidence arbitration, bitemporal history, dependency analysis, and explainable retrieval.',
+    problem: 'AI assistants can return stale or conflicting memories without showing how changes affect related knowledge.',
+    description: 'A full-stack memory system that arbitrates competing claims using evidence and source authority, preserves valid-time and known-time history, traces downstream impact, and retrieves memories with contextual filters and revision citations.',
+    stack: ['React', 'TypeScript', 'FastAPI', 'Python', 'SQLite', 'NetworkX', 'PyTorch'],
+    metric: '320/320 correct answers on the held-out structured benchmark',
+    businessImpact: 'Makes memory changes auditable and flags dependent records for review instead of silently rewriting them.',
+    showItems: ['Conflict arbitration', 'Memory Blast Radius', 'Bitemporal history', 'Evidence citations', 'Query Lab'],
+    tags: ['AI', 'Memory Systems', 'Full-Stack'],
+    featured: true,
+    date: 'Dec 2026',
+    category: 'ai',
+    github: 'https://github.com/keshav6624/MemoryMesh',
+    content: `Overview\nMemoryMesh is conflict-aware, bitemporal memory infrastructure for AI assistants. It tracks what a claim was true and when the system learned it, while preserving evidence and revision history.\n\nKey capabilities\n• Maps direct and transitive dependencies so affected memories can be reviewed after a change.\n• Compares evidence and source authority to arbitrate contradictions, quarantine lower-authority claims, or abstain when a dispute is unresolved.\n• Queries historical claims by valid time and known time.\n• Retrieves memories using contextual filters, semantic ranking, and revision citations.\n• Turns natural-language extraction into editable proposals that require explicit human confirmation.\n\nArchitecture and evaluation\nA React and TypeScript workspace connects to a FastAPI backend with deterministic arbitration, SQLite persistence, and NetworkX dependency analysis. The documented seed-42 evaluation reports 320/320 correct answers across held-out synthetic structured benchmark questions; results reflect that benchmark setup, not a general guarantee of model accuracy.`
+  },
 ] satisfies Project[];

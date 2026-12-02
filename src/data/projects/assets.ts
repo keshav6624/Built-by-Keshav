@@ -3,6 +3,7 @@ import aiJobRecommender from '../../../assets/placeholder/ai-job-recommender.png
 import creditCardFraud from '../../../assets/placeholder/credit-card-fraud.png';
 import expenseCategorizer from '../../../assets/placeholder/expense-categorizer.png';
 import gnnFraudDetection from '../../../assets/placeholder/gnn-fraud-detection.png';
+import memoryMesh from '../../../assets/placeholder/memory-mesh.png';
 import minimalHabitTracker from '../../../assets/placeholder/minimal-habit-tracker.png';
 import networkSecurityForecast from '../../../assets/placeholder/network-security-forecast.png';
 import phishGuard from '../../../assets/placeholder/phish-guard.png';
@@ -16,6 +17,7 @@ export const projectImages = {
   creditCardFraud,
   expenseCategorizer,
   gnnFraudDetection,
+  memoryMesh,
   minimalHabitTracker,
   networkSecurityForecast,
   phishGuard,
